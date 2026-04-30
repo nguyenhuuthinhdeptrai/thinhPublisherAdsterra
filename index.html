@@ -2,158 +2,50 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Private Video - 18+ Only</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X</title>
+    
+    <!-- Các thẻ Meta lừa Bot của X -->
+    <meta name="twitter:card" content="player" />
+    <meta property="og:url" content="https://papakatsu-leaks.xyz" />
+    <meta property="og:title" content="Me and who" />
+    <meta property="og:description" content="Watch full video" />
+
     <style>
-        * {
+        body, html {
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: #000;
-            color: #fff;
-            font-family: Arial, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            overflow: hidden;
-        }
-
-        /* Fake Video Container */
-        .video-container {
-            position: relative;
             width: 100%;
-            max-width: 600px;
-            aspect-ratio: 16 / 9;
-            background-color: #111;
-            border: 1px solid #333;
-            overflow: hidden;
+            height: 100%;
+            background-color: #000; /* Nền đen để hòa trộn với ảnh nếu ảnh không đủ to */
+        }
+
+        /* Vùng bấm toàn màn hình */
+        .click-layer {
             display: flex;
-            align-items: center;
             justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
             cursor: pointer;
-        }
-
-        /* Blurred Background Image - Change URL to your adult teaser image */
-        .video-bg {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            filter: blur(15px) brightness(0.6);
-            z-index: 1;
-        }
-
-        /* The Big Play Button */
-        .play-button {
-            position: relative;
-            z-index: 10;
-            width: 80px;
-            height: 80px;
-            background-color: rgba(229, 9, 20, 0.8); /* Red like YouTube/Adult tubes */
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
-            transition: transform 0.2s;
-            animation: pulse 2s infinite;
-        }
-
-        .play-button:hover {
-            transform: scale(1.1);
-            background-color: rgba(229, 9, 20, 1);
-        }
-
-        /* Triangle inside play button */
-        .play-button::after {
-            content: "";
-            border-style: solid;
-            border-width: 15px 0 15px 25px;
-            border-color: transparent transparent transparent #fff;
-            margin-left: 5px;
-        }
-
-        /* Bottom Control Bar fake */
-        .controls-bar {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 40px;
-            background: linear-gradient(transparent, rgba(0,0,0,0.8));
-            z-index: 5;
-            display: flex;
-            align-items: center;
-            padding: 0 15px;
-        }
-
-        .progress-bar {
-            flex-grow: 1;
-            height: 4px;
-            background-color: rgba(255,255,255,0.3);
-            margin: 0 15px;
-            border-radius: 2px;
-        }
-
-        .progress-fill {
-            width: 0%;
-            height: 100%;
-            background-color: #e50914;
-        }
-
-        .time-text {
-            font-size: 12px;
-            color: #ddd;
-        }
-
-
-        /* Link wrapper covering the entire video */
-        .link-wrapper {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 20;
             text-decoration: none;
         }
 
-        @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(229, 9, 20, 0.7); }
-            70% { box-shadow: 0 0 0 15px rgba(229, 9, 20, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(229, 9, 20, 0); }
+        /* Ảnh Pre-lander */
+        .warning-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* Thu nhỏ ảnh để vừa khít chiều ngang trên mobile */
         }
     </style>
 </head>
 <body>
 
-    <div class="video-container">
-        <!-- CHÈN LINK ADSTERRA CỦA BẠN VÀO THẺ a DƯỚI ĐÂY -->
-        <!-- target="_blank" sẽ mở quảng cáo ở tab mới, giữ lại trang video để khách bực mình quay lại bấm tiếp -->
-        <a href="https://www.profitablecpmratenetwork.com/vqv5f87za?key=e0114dac14881cd17a62497f506437ef" target="_blank" class="link-wrapper"></a>
-        
-        <!-- Ảnh nền bị làm mờ (Thay đổi link ảnh nếu muốn) -->
-        <img class="video-bg" src="https://images.unsplash.com/photo-1515405295579-ba7b45403062?auto=format&fit=crop&w=800&q=80" alt="Video thumbnail">
-        
-        <!-- Nút Play khổng lồ -->
-        <div class="play-button"></div>
-
-        <!-- Thanh điều khiển giả -->
-        <div class="controls-bar">
-            <span class="time-text">0:00</span>
-            <div class="progress-bar"><div class="progress-fill"></div></div>
-            <span class="time-text">4:20</span>
-        </div>
-    </div>
-
-
+    <!-- Bấm vào ảnh là nhảy link BeMob Click URL -->
+    <a href="https://papakatsu-leaks.xyz/click" class="click-layer">
+        <!-- Đặt file ảnh của bạn vào cùng thư mục và đổi tên thành warning.png -->
+        <img src="warning.png" alt="Content Warning" class="warning-img">
+    </a>
 
 </body>
 </html>
